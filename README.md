@@ -11,7 +11,7 @@
 
 ### 🎖️ Badges
 <a href="https://www.credly.com/badges/3c9b4564-77ec-4817-88ff-67f6a9840804/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Credly Badge" width="80" height="80" />
+  <img src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Credly Badge" width="40" height="40" />
 </a>
 <br>
 <picture>
