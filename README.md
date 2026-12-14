@@ -10,7 +10,9 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/luis_juniorn)
 
 ### 🎖️ Badges
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="3c9b4564-77ec-4817-88ff-67f6a9840804" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+<a href="https://www.credly.com/badges/3c9b4564-77ec-4817-88ff-67f6a9840804/public_url" target="_blank">
+  <img src="URL_DA_IMAGEM_AQUI" alt="Minha Badge Credly" width="120" height="120" />
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisjnr/luisjnr/output/snake-dark.svg">
